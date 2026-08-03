@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Orbit Design System — Case Study · Yasin Ahmed</title>
+  <meta name="description" content="Case study: Orbit Design System for Grameenphone UX — tokens, components, documentation, and developer handoff." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=Manrope:wght@400;500;600;700;800&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="logo" href="../index.html"><span class="logo-mark">YA</span><span>Yasin Ahmed</span></a>
+      <nav class="nav" aria-label="Primary">
+        <a href="../index.html#projects">Work</a>
+        <a href="../index.html#process">Process</a>
+        <a href="../index.html#contact">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle color theme">
+          <svg id="iconSun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+          <svg id="iconMoon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" hidden><path d="M21 14.5A8.5 8.5 0 1 1 9.5 3 7 7 0 0 0 21 14.5z"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="cs-hero">
+      <div class="container">
+        <nav class="cs-breadcrumb" aria-label="Breadcrumb">
+          <a href="../index.html">Home</a><span>/</span><a href="../index.html#projects">Projects</a><span>/</span><span>Orbit Design System</span>
+        </nav>
+        <h1>Orbit Design System</h1>
+        <p class="lead">A telecom-grade foundation for consistent UI—tokens, components, documentation, and a live presentation layer that makes the system tangible for product and engineering teams.</p>
+        <div class="cs-meta-grid">
+          <div class="cs-meta-item"><span>Role</span><strong>Product Designer · Design Systems</strong></div>
+          <div class="cs-meta-item"><span>Team</span><strong>Grameenphone UX</strong></div>
+          <div class="cs-meta-item"><span>Duration</span><strong>Apr 2025 — Present</strong></div>
+          <div class="cs-meta-item"><span>Tools</span><strong>Figma · TypeScript · Vercel</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cs-content">
+      <div class="container">
+        <article>
+          <div class="cs-image">Orbit · Tokens · Components · Docs</div>
+
+          <h2>Overview</h2>
+          <p>Orbit is a design system initiative focused on scalable interface patterns for Grameenphone experiences, aligned with Grameenphone and Telenor design standards. Beyond visual polish, the work emphasized reusable components, semantic tokens, and a documentation experience engineers and designers can share—extended into a public presentation build at <a href="https://orbit-design-system-gp.vercel.app" target="_blank" rel="noopener">orbit-design-system-gp.vercel.app</a>.</p>
+
+          <h2>Problem</h2>
+          <p>Large product organizations accumulate UI drift: inconsistent spacing, competing color decisions, brittle components, and handoff friction. Without a governed system, every new feature reinvented patterns, slowing delivery and eroding brand coherence across channels.</p>
+
+          <h2>Research</h2>
+          <ul>
+            <li>Audited existing UI patterns across product surfaces for duplication and ambiguity.</li>
+            <li>Mapped designer–developer pain points around naming, states, and responsive behavior.</li>
+            <li>Benchmarked mature systems (Airbnb, Material-adjacent practices, token-first approaches) for governance lessons applicable to telecom scale.</li>
+          </ul>
+
+          <h2>Goals</h2>
+          <ul>
+            <li>Establish a coherent token language for color, type, and spacing.</li>
+            <li>Define reusable components with clear variants and states.</li>
+            <li>Improve developer handoff quality through structured documentation.</li>
+            <li>Create a living presentation of the system for stakeholder alignment.</li>
+          </ul>
+
+          <h2>Constraints</h2>
+          <p>Work within enterprise design and brand guidelines; support multi-squad adoption; keep documentation lightweight enough to maintain; balance ideal architecture with shipping velocity. Replace with your information. for confidential stakeholder constraints.</p>
+
+          <h2>Process</h2>
+          <p>Discovery → inventory → token architecture → component prioritization → Figma structuring (variables, auto layout, variants) → documentation → interactive presentation build → feedback loops with product and engineering.</p>
+
+          <div class="cs-panel">
+            <h3>Wireframes &amp; structure</h3>
+            <p>Early work focused on information architecture for the system itself: foundations, components, patterns, and usage guidance—so people could find answers faster than hunting through file pages.</p>
+          </div>
+
+          <h2>Design System</h2>
+          <ul>
+            <li><strong>Variables &amp; tokens:</strong> semantic color roles, type scale, spacing rhythm.</li>
+            <li><strong>Components:</strong> prioritised building blocks with variants and interaction states.</li>
+            <li><strong>Accessibility:</strong> contrast and focus considerations for WCAG AA alignment.</li>
+            <li><strong>Documentation:</strong> usage notes and implementation-friendly naming.</li>
+          </ul>
+
+          <h2>Visual Design</h2>
+          <p>Visual language stayed purposeful and product-forward—clarity over decoration—so components feel premium without fighting content hierarchy. The presentation experience uses modern layout, restrained motion, and crisp type to communicate system maturity.</p>
+
+          <h2>Prototype &amp; Developer Handoff</h2>
+          <p>Figma structure supports Dev Mode inspection. The TypeScript/Vercel presentation demonstrates how system narrative, examples, and guidelines can live beside code deployment practices—reducing “lost in translation” moments during implementation.</p>
+
+          <h2>Final Solution</h2>
+          <p>A cohesive design system foundation plus a shareable, production-deployed presentation that makes Orbit understandable, reviewable, and adoptable.</p>
+
+          <h2>Business Impact</h2>
+          <p>Replace with your information. Suggested metrics to add: reduced UI inconsistency tickets, faster feature UI assembly time, fewer design–dev revisions, adoption rate across squads.</p>
+
+          <h2>User Impact</h2>
+          <p>End users experience more predictable interfaces; designers move faster with shared components; engineers receive clearer specs and fewer ambiguous states.</p>
+
+          <h2>Learnings</h2>
+          <ul>
+            <li>Systems succeed when documentation is as intentional as components.</li>
+            <li>Living demos accelerate stakeholder buy-in more than static slides.</li>
+            <li>Token discipline early prevents expensive redesign later.</li>
+          </ul>
+
+          <h2>Links</h2>
+          <p>
+            <a class="btn btn--primary" href="https://orbit-design-system-gp.vercel.app" target="_blank" rel="noopener">Live prototype</a>
+            <a class="btn btn--secondary" href="https://github.com/yasinahmeduiux/orbit-design-system-gp" target="_blank" rel="noopener">GitHub</a>
+            <a class="btn btn--ghost" href="https://www.behance.net/yasinahmeduiux" target="_blank" rel="noopener">Behance</a>
+          </p>
+
+          <div class="cs-nav">
+            <a href="../index.html#projects">← All projects</a>
+            <a href="ai-project-management.html">Next: AI Project Management →</a>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-bottom">
+      <span>© <span id="year"></span> Yasin Ahmed</span>
+      <a class="back-top" href="../index.html">Back to portfolio</a>
+    </div>
+  </footer>
+  <script src="../js/main.js" defer></script>
+</body>
+</html>
